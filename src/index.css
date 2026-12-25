@@ -1,0 +1,149 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #263238;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+h1 {
+    background-color: #172554;
+    color: white;
+    padding: 22px 30px;
+    font-size: 25px;
+}
+
+nav {
+    background-color: white;
+    padding: 16px 30px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: center;
+
+}
+
+nav a {
+    text-decoration: none;
+    color: #334155;
+    margin-right: 20px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 20px 0;
+}
+
+button {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    margin: 5px;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+input {
+    width: 100%;
+    max-width: 350px;
+    padding: 11px;
+    margin: 8px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+h2 {
+    margin: 20px 0;
+    color: #172554;
+}
+
+h3 {
+    margin: 12px 0;
+}
+
+/* Center page content */
+#root > div > :not(h1):not(nav):not(hr) {
+    text-align: center;
+}
+
+/* Center forms */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Center student list */
+form input {
+    width: 350px;
+}
+
+button {
+    margin: 5px;
+}
+
+
+/* Students page */
+.students-page {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Add Student Card */
+.form-card {
+    background-color: white;
+    max-width: 600px;
+    margin: 5px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Student List Card */
+.list-card {
+    background-color: white;
+    width: 100%;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Card headings */
+.form-card h2,
+.list-card h2 {
+    margin-bottom: 25px;
+    color: #172554;
+}
+
+/* Student records */
+.list-card > div {
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
