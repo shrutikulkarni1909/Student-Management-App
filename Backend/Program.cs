@@ -9,9 +9,12 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("ReactFrontend", policy =>
     {
-        policy.WithOrigins("http://localhost:5173")
-              .AllowAnyHeader()
-              .AllowAnyMethod();
+        policy.WithOrigins(
+        "http://localhost:5173",
+        "https://student-management-app-ashen-eight.vercel.app"
+    )
+    .AllowAnyHeader()
+    .AllowAnyMethod();
     });
 });
 
